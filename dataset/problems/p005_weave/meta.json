@@ -1,0 +1,8 @@
+{
+  "id": "p005_weave",
+  "issue": "weave() loses entries when the same value appears in both inputs.",
+  "bug_category": "wrong_state_update",
+  "broken_function": "weave",
+  "difficulty": "medium",
+  "issue_precision": "medium"
+}

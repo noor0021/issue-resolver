@@ -1,0 +1,8 @@
+{
+  "id": "p001_range_locate",
+  "issue": "locate() returns -1 for a value that is present at the last index of the list.",
+  "bug_category": "off_by_one",
+  "broken_function": "locate",
+  "difficulty": "easy",
+  "issue_precision": "medium"
+}

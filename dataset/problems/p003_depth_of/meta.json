@@ -1,0 +1,8 @@
+{
+  "id": "p003_depth_of",
+  "issue": "depth_of() sometimes reports a smaller number than expected on certain shapes of input.",
+  "bug_category": "missing_base_case",
+  "broken_function": "depth_of",
+  "difficulty": "medium",
+  "issue_precision": "vague"
+}

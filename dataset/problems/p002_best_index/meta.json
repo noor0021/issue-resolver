@@ -1,0 +1,8 @@
+{
+  "id": "p002_best_index",
+  "issue": "best_index() returns the position of the last occurrence when the largest value appears more than once. It should return the first occurrence.",
+  "bug_category": "wrong_comparison",
+  "broken_function": "best_index",
+  "difficulty": "easy",
+  "issue_precision": "precise"
+}

@@ -1,0 +1,8 @@
+{
+  "id": "p004_running_total",
+  "issue": "Every value in the list returned by running_total() is one greater than it should be.",
+  "bug_category": "bad_initialization",
+  "broken_function": "running_total",
+  "difficulty": "easy",
+  "issue_precision": "precise"
+}
