@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Issue Resolver</title>
+  <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+  <header>
+    <h1>Autonomous Issue Resolver</h1>
+    <button id="start">Start run</button>
+  </header>
+
+  <main>
+    <div class="card" id="progress" style="display:none">
+      <div class="row">
+        <strong>Current run</strong>
+        <span class="muted" id="progressText"></span>
+      </div>
+      <div class="bar"><div id="bar" style="width:0%"></div></div>
+      <div class="log" id="log"></div>
+    </div>
+
+    <div class="card">
+      <div class="row"><strong>Runs</strong></div>
+      <div id="runs" style="margin-top:12px"></div>
+    </div>
+  </main>
+
+  <script type="module" src="/js/runs.js"></script>
+</body>
+</html>
