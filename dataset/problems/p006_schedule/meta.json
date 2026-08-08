@@ -1,0 +1,9 @@
+{
+  "id": "p006_schedule",
+  "issue": "Some entries that should have been combined are still listed separately in the output of compact().",
+  "bug_category": "wrong_comparison",
+  "broken_function": "overlaps",
+  "difficulty": "hard",
+  "issue_precision": "vague",
+  "tier": "hard"
+}
