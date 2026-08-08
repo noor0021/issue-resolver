@@ -1,0 +1,22 @@
+Your previous fix did not work.
+
+BUG REPORT:
+{issue}
+
+THE FILE YOU PRODUCED LAST TIME:
+```python
+{previous}
+```
+
+RUNNING THE TESTS AGAINST IT GAVE:
+{failures}
+
+Study the failure output carefully. Your last change was wrong or
+incomplete. Do not repeat it.
+
+Return the complete corrected contents of solution.py.
+
+Rules:
+- Output the whole file, not a diff and not a fragment.
+- Keep all existing function and parameter names exactly as they are.
+- Output only code. No explanation before or after.

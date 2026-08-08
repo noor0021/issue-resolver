@@ -1,0 +1,17 @@
+You are fixing a bug in a Python file.
+
+BUG REPORT:
+{issue}
+
+CURRENT FILE (solution.py):
+```python
+{source}
+```
+
+Return the complete corrected contents of solution.py.
+
+Rules:
+- Output the whole file, not a diff and not a fragment.
+- Change only what is necessary to fix the reported bug.
+- Keep all existing function and parameter names exactly as they are.
+- Output only code. No explanation before or after.
